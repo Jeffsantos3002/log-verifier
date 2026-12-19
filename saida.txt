@@ -1,6 +1,6 @@
 Estado do log nas últimas 24 horas:
 ==================================================
-[2026-12-19 05:50:02] Erro ao acessar o log: HTTPSConnectionPool(host='bruno.dcomp.ufs.br', port=443): Max retries exceeded with url: /aulas/paa/notas/jefersonoliveira_202100045662_criptografia.log (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1148)')))
+[2026-12-19 11:08:19] Erro ao acessar o log: HTTPSConnectionPool(host='bruno.dcomp.ufs.br', port=443): Max retries exceeded with url: /aulas/paa/notas/jefersonoliveira_202100045662_criptografia.log (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1148)')))
 ==================================================
 Estado atual do log:
 Nenhum log válido recebido ainda
